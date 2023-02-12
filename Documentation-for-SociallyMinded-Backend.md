@@ -1,7 +1,6 @@
 # REST API Reference
 
-- Documentation for all REST APIs in SociallyMinded Backend
-- Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
+Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 
 ## Customer
 
@@ -79,7 +78,7 @@
 
 ### POST
 
-`/entity.product/`
+`/entity.product`
 - Create a new product
 
 ### PUT
@@ -90,5 +89,35 @@
 `/entity.product/{id}`
 - Delete the product
 
+## OrderRecord
 
+### GET
+
+`/entity.orderrecord`
+- Returns all order records
+
+`/entity.orderrecord/{id}`
+- Returns order record by id
+
+`/entity.orderrecord/findOrderRecordsByCustomerId/{customerId}`
+- Returns order records of a customer using customer ID
+
+`/entity.orderrecord/findOrderRecordsByProductId/{productId}`
+- Returns order records of a product using product ID
+
+- `/entity.orderrecord/count`
+- Returns total number of entries in Order Records table
+
+
+### POST
+`/entity.orderrecord`
+- Create a new order record
+
+### PUT
+`/entity.orderrecord/{id}`
+- Update order record details
+
+### DELETE
+`/entity.orderrecord/{id}`
+- Delete order record 
 
