@@ -87,7 +87,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 
 ### DELETE
 `/entity.product/{id}`
-- Delete the product
+- Delete a product by ID
 
 ## OrderRecord
 
@@ -119,5 +119,37 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 
 ### DELETE
 `/entity.orderrecord/{id}`
-- Delete order record 
+- Delete an order record by ID
 
+## Review
+
+### GET
+
+`/entity.review`
+- Returns all reviews
+
+`/entity.review/{id}`
+- Returns review by ID
+
+`/entity.review/findReviewsByProductId/{productId}`
+- Returns all reviews of a product using product ID
+
+`/entity.review/findReviewsByCustomerId/{customerId}`
+- Returns all reviews made by a customer using customer ID
+
+`/entity.review/count`
+- Returns total number of entries in Review table
+
+### POST
+
+`/entity.review`
+- Create a new review
+
+### PUT
+
+`/entity.review/{id}`
+- Update details of a review
+
+### 
+`/entity.review/{id}`
+- Delete a review by ID
