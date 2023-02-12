@@ -87,6 +87,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 ### PUT
 `/entity.product/{id}
 - Update product details
+- Request JSON params 
   * product : product entity
   * socialEnterpriseId : social enterprise ID
 
@@ -117,6 +118,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 ### POST
 `/entity.orderrecord`
 - Create a new order record
+- Request JSON params 
   * record : record entity
   * productId : product ID
   * customerId : customer ID
@@ -124,6 +126,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 ### PUT
 `/entity.orderrecord/{id}`
 - Update order record details
+- Request JSON params 
   * record : record entity
   * productId : product ID
   * customerId : customer ID
@@ -155,6 +158,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 
 `/entity.review`
 - Create a new review
+- Request JSON params 
   * review : review entity
   * productId : product ID
   * customerId : customer ID
@@ -163,6 +167,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 
 `/entity.review/{id}`
 - Update details of a review
+- Request JSON params 
   * review : review entity
   * productId : product ID
   * customerId : customer ID
