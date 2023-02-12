@@ -85,7 +85,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
   * socialEnterpriseId : social enterprise ID
 
 ### PUT
-`/entity.product/{id}
+`/entity.product/{id}`
 - Update product details
 - Request JSON params 
   * product : product entity
