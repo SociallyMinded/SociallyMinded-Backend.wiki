@@ -150,6 +150,7 @@ Path : http://localhost:8080/SociallyMinded-war/webresources/ [api path]
 `/entity.review/{id}`
 - Update details of a review
 
-### 
+### DELETE
+
 `/entity.review/{id}`
 - Delete a review by ID
